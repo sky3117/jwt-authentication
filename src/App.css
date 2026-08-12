@@ -1,0 +1,423 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at top, #1e3a5f 0%, #0f172a 45%, #020617 100%);
+}
+
+.login-container {
+  width: 100%;
+  max-width: 560px;
+}
+
+/* Header */
+
+.login-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.login-header h1 {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.login-header p {
+  margin: 12px 0 6px;
+  font-size: 18px;
+  color: #93c5fd;
+}
+
+.login-header span {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+/* Login Card */
+
+.login-card {
+  width: 100%;
+  padding: 32px;
+  border: 1px solid #334155;
+  border-radius: 18px;
+  background: rgba(30, 41, 59, 0.95);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.login-card h2 {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 28px;
+  color: #f8fafc;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #94a3b8;
+  margin: 0 0 25px;
+}
+
+.login-card label {
+  display: block;
+  margin: 16px 0 7px;
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.login-card input,
+.login-card select {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #475569;
+  border-radius: 9px;
+  background: #0f172a;
+  color: #f8fafc;
+  outline: none;
+}
+
+.login-card input:focus,
+.login-card select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.login-button {
+  width: 100%;
+  height: 50px;
+  margin-top: 24px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* Error */
+
+.error {
+  margin: 15px 0 0;
+  padding: 10px;
+  text-align: center;
+  border-radius: 7px;
+  background: #451a1a;
+  color: #fca5a5;
+}
+
+/* Demo */
+
+.demo-box {
+  margin-top: 24px;
+  padding: 18px;
+  border-radius: 10px;
+  background: #0f172a;
+  border: 1px solid #334155;
+}
+
+.demo-box h3 {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #60a5fa;
+}
+
+.demo-box p {
+  margin: 7px 0;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.demo-box strong {
+  color: #e2e8f0;
+}
+
+/* Experiment Info */
+
+.experiment-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.experiment-info div {
+  padding: 16px;
+  text-align: center;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.8);
+}
+
+.experiment-info strong {
+  display: block;
+  color: #60a5fa;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.experiment-info span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-page {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background:
+    radial-gradient(circle at top, #1e3a5f 0%, #0f172a 50%, #020617 100%);
+}
+
+.dashboard-card {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  border: 1px solid #334155;
+  border-radius: 20px;
+  background: rgba(30, 41, 59, 0.95);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 32px 38px;
+  border-bottom: 1px solid #334155;
+}
+
+.dashboard-top h1 {
+  margin: 8px 0 5px;
+  font-size: 36px;
+  color: #f8fafc;
+}
+
+.dashboard-top p {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.role-badge.admin {
+  background: #172554;
+  color: #60a5fa;
+}
+
+.role-badge.editor {
+  background: #422006;
+  color: #fbbf24;
+}
+
+.role-badge.viewer {
+  background: #052e16;
+  color: #4ade80;
+}
+
+.logout-button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background: #b91c1c;
+}
+
+/* Dashboard Content */
+
+.dashboard-content {
+  padding: 35px 38px 45px;
+}
+
+.welcome-box {
+  padding: 25px;
+  border-radius: 12px;
+  background: #0f172a;
+  border: 1px solid #334155;
+}
+
+.welcome-box h2 {
+  margin: 0 0 8px;
+  color: #60a5fa;
+}
+
+.welcome-box p {
+  margin: 0;
+  color: #94a3b8;
+}
+
+/* Features */
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.feature-card {
+  padding: 23px;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background: #111827;
+  transition: 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  border-color: #3b82f6;
+}
+
+.feature-card h3 {
+  margin: 0 0 9px;
+  color: #e2e8f0;
+}
+
+.feature-card p {
+  margin: 0;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+
+/* =========================
+   ACCESS DENIED
+========================= */
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background:
+    radial-gradient(circle at top, #3f1d1d 0%, #0f172a 50%, #020617 100%);
+}
+
+.access-denied-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 50px;
+  text-align: center;
+  border: 1px solid #7f1d1d;
+  border-radius: 18px;
+  background: #1e293b;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.denied-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.access-denied-card h1 {
+  margin: 0 0 10px;
+  font-size: 38px;
+  color: #f87171;
+}
+
+.access-denied-card p {
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.access-denied-card button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+  .login-header h1 {
+    font-size: 32px;
+  }
+
+  .login-card {
+    padding: 24px;
+  }
+
+  .experiment-info {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dashboard-top h1 {
+    font-size: 28px;
+  }
+
+  .dashboard-content {
+    padding: 25px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .access-denied-card {
+    padding: 35px 20px;
+  }
+}
